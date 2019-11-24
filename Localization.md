@@ -21,5 +21,6 @@ Yo will see the settings like:
 
 Change the value of AppCulture from
 ` <add key="AppCulture" value="" /> `
-to
+to Ukrainian
 ` <add key="AppCulture" value="uk" /> `
+
