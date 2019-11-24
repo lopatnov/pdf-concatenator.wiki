@@ -1,5 +1,3 @@
-# PDF concatenator
-
 This software is a tool that concatenate pdf files.
 
 ![screenshot](https://raw.githubusercontent.com/lopatnov/pdf-concatenator/master/images/screenshot.png)
